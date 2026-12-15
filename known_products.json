@@ -1,7 +1,5 @@
 [
-  "bepfw26cs19-black",
   "bepfw26cs22",
-  "bepfw26cs23",
   "bepfw26cs24-black",
   "bepfw26cs24-h_gray",
   "bepfw26cs25-black",
@@ -27,6 +25,9 @@
   "bepfw26ei26",
   "bepfw26ei27",
   "bepfw26ei35",
+  "bepfw26ei37",
+  "bepfw26ei38",
+  "bepfw26ei39",
   "bepfw26ei45",
   "bepfw26lt11",
   "bepfw26lt12-black",
@@ -45,6 +46,5 @@
   "bepfw26lt18-white",
   "bepfw26lt19",
   "bepfw26lt21-black",
-  "bepfw26lt21-white",
-  "bepfw26lt24"
+  "bepfw26lt21-white"
 ]
